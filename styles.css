@@ -110,3 +110,22 @@ th {
   color: red;
   font-weight: bold;
 }
+
+.error {
+    color: red;
+    background-color: #ffe5e5;
+    border: 1px solid red;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+ 
+tr.aprovat td:last-child {
+    color: green;
+    font-weight: bold;
+}
+ 
+tr.suspes td:last-child {
+    color: red;
+    font-weight: bold;
+}
